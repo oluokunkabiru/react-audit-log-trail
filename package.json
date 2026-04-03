@@ -1,0 +1,31 @@
+{
+  "name": "@yourvendor/audit-trail-react",
+  "version": "1.0.0",
+  "description": "Headless React hooks and components for laravel-audit-trail",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "license": "MIT",
+  "keywords": ["laravel", "audit", "trail", "react", "hooks", "diff"],
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src --ext .ts,.tsx"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^14.0.0",
+    "@testing-library/react-hooks": "^8.0.0",
+    "@types/react": "^18.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0",
+    "jsdom": "^24.0.0",
+    "@vitejs/plugin-react": "^4.0.0"
+  },
+  "dependencies": {}
+}
