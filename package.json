@@ -1,8 +1,8 @@
 {
-  "name": "react-audit-log-trail",
+  "name": "@devvboy/react-audit-log-trail",
   "version": "1.0.0",
   "description": "Headless React hooks and components for laravel-audit-trail",
-  "author": "Oluokun Kabiru <oluokunkabiru2015@gmail.com>",
+  "author": "Oluokun Kabiru Adesina <oluokunkabiru2015@gmail.com>",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/oluokunkabiru/react-audit-log-trail.git"
