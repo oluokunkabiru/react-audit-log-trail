@@ -1,21 +1,21 @@
-# @yourvendor/audit-trail-react
+# react-audit-log-trail
 
-Headless React hooks and components for [laravel-audit-trail](https://github.com/yourvendor/laravel-audit-trail).
+Headless React hooks and components for [laravel-audit-trail](https://github.com/oluokunkabiru/laravel-audit-trail).
 
 Handles fetching, pagination, filtering, and diff parsing. You bring the styles.
 
 ## Installation
 
 ```bash
-npm install @yourvendor/audit-trail-react
+npm install react-audit-log-trail
 # or
-yarn add @yourvendor/audit-trail-react
+yarn add react-audit-log-trail
 ```
 
 ## Quick start
 
 ```tsx
-import { useAuditTrail, AuditTimeline } from '@yourvendor/audit-trail-react';
+import { useAuditTrail, AuditTimeline } from 'react-audit-log-trail';
 
 function UserAuditLog({ userId }: { userId: string }) {
   const { logs, loading, error, nextPage, prevPage, hasNextPage, hasPrevPage } =
@@ -149,7 +149,7 @@ import {
   formatFieldValue,   // any value → readable string
   actorInitials,      // 'Alice Smith' → 'AS'
   expandDiff,         // entry → DiffLine[] (GitHub-style two-line diffs)
-} from '@yourvendor/audit-trail-react';
+} from 'react-audit-log-trail';
 ```
 
 ## TypeScript
@@ -163,7 +163,7 @@ import type {
   DiffLine,
   PaginationMeta,
   UseAuditTrailOptions,
-} from '@yourvendor/audit-trail-react';
+} from 'react-audit-log-trail';
 ```
 
 ## Expected API response shape
