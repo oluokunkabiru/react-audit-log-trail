@@ -15,7 +15,15 @@
   "module": "dist/index.esm.js",
   "types": "dist/index.d.ts",
   "license": "MIT",
-  "keywords": ["laravel", "audit", "trail", "react", "hooks", "diff"],
+  "keywords": [
+    "core",
+    "laravel",
+    "audit",
+    "trail",
+    "react",
+    "hooks",
+    "diff"
+  ],
   "files": ["dist"],
   "scripts": {
     "build": "tsup src/index.ts --format cjs,esm --dts",
