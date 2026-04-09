@@ -7,9 +7,9 @@ Handles fetching, pagination, filtering, and diff parsing. You bring the styles.
 ## Installation
 
 ```bash
-npm install @devvboy/react-audit-log-trail
+npm install react-audit-log-trail
 # or
-yarn add @devvboy/react-audit-log-trail
+yarn add react-audit-log-trail
 ```
 
 ## Quick start
