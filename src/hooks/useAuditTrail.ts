@@ -21,6 +21,8 @@ async function defaultFetcher(
   return response.json();
 }
 
+const DEFAULT_HEADERS = {};
+
 export function useAuditTrail(options: UseAuditTrailOptions): UseAuditTrailReturn {
   const {
     endpoint,
@@ -31,7 +33,7 @@ export function useAuditTrail(options: UseAuditTrailOptions): UseAuditTrailRetur
     from,
     to,
     perPage = 20,
-    headers = {},
+    headers = DEFAULT_HEADERS,
     fetcher = defaultFetcher,
   } = options;
 

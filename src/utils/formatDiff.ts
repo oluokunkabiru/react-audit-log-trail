@@ -12,24 +12,27 @@ export function formatDiff(entry: AuditLogEntry): DiffLine[] {
     new Set([...Object.keys(before), ...Object.keys(after)])
   );
 
-  return allFields.map((field): DiffLine => {
+  const lines: DiffLine[] = [];
+
+  for (const field of allFields) {
     const oldValue = before[field];
     const newValue = after[field];
+    const inBefore = field in before;
+    const inAfter  = field in after;
 
-    let type: DiffLineType;
-
-    if (!(field in before) && field in after) {
-      type = 'added';
-    } else if (field in before && !(field in after)) {
-      type = 'removed';
+    if (!inBefore && inAfter) {
+      lines.push({ field, type: 'added', oldValue: undefined, newValue });
+    } else if (inBefore && !inAfter) {
+      lines.push({ field, type: 'removed', oldValue, newValue: undefined });
     } else if (JSON.stringify(oldValue) !== JSON.stringify(newValue)) {
-      type = 'removed'; // We'll emit two lines for changed fields
+      lines.push({ field, type: 'removed', oldValue, newValue });
+      lines.push({ field, type: 'added',   oldValue, newValue });
     } else {
-      type = 'unchanged';
+      lines.push({ field, type: 'unchanged', oldValue, newValue });
     }
+  }
 
-    return { field, type, oldValue, newValue };
-  });
+  return lines;
 }
 
 /**
